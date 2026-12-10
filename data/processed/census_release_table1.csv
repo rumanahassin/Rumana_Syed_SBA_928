@@ -1,0 +1,11 @@
+Year,Quarter,Period,EstimateStatus,Adjustment,SourceFile,TotalRetailSalesUSDMillions,EcommerceSalesUSDMillions,EcommerceSharePct,TotalRetailQoQPct,EcommerceQoQPct,TotalRetailYoYPct,EcommerceYoYPct
+2025,3,2025-Q3,Not marked preliminary,Adjusted,26q3table1.xlsx,1839422,314500,17.1,1.4,2.3,3.6,5.4
+2025,3,2025-Q3,Not marked preliminary,Not Adjusted,26q3table1.xlsx,1847223,304151,16.5,0.3,1.7,3.8,5.5
+2025,4,2025-Q4,Not marked preliminary,Adjusted,26q3table1.xlsx,1850773,319980,17.3,0.6,1.7,2.3,5.0
+2025,4,2025-Q4,Not marked preliminary,Not Adjusted,26q3table1.xlsx,1938261,365425,18.9,4.9,20.1,2.4,4.9
+2026,1,2026-Q1,Not marked preliminary,Adjusted,26q3table1.xlsx,1867151,329606,17.7,0.9,3.0,3.0,8.5
+2026,1,2026-Q1,Not marked preliminary,Not Adjusted,26q3table1.xlsx,1743886,302070,17.3,-10.0,-17.3,3.1,8.2
+2026,2,2026-Q2,Not marked preliminary,Adjusted,26q3table1.xlsx,1919897,341748,17.8,2.8,3.7,5.8,11.2
+2026,2,2026-Q2,Not marked preliminary,Not Adjusted,26q3table1.xlsx,1947076,333649,17.1,11.7,10.5,5.7,11.6
+2026,3,2026-Q3,p,Adjusted,26q3table1.xlsx,1941858,347322,17.9,1.1,1.6,5.6,10.4
+2026,3,2026-Q3,p,Not Adjusted,26q3table1.xlsx,1950126,335706,17.2,0.2,0.6,5.6,10.4

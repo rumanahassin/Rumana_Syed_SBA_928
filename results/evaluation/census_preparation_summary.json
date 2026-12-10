@@ -1,0 +1,37 @@
+{
+  "source": "U.S. Census Bureau",
+  "release_snapshot": "2026-Q3",
+  "currency": "USD",
+  "sales_units": "Millions of USD",
+  "adjusted_observations": 108,
+  "unadjusted_observations": 108,
+  "earliest_period": "1999-Q4",
+  "latest_period": "2026-Q3",
+  "quarterly_release_records": 10,
+  "sampling_uncertainty_records": 5,
+  "latest_adjusted_estimate": {
+    "Year": 2026,
+    "Quarter": 3,
+    "Period": "2026-Q3",
+    "EstimateStatus": "p",
+    "Adjustment": "Adjusted",
+    "SourceFile": "tsadjustedsales.xlsx",
+    "TotalRetailSalesUSDMillions": 1941858,
+    "EcommerceSalesUSDMillions": 347322,
+    "EcommerceSharePct": 17.9,
+    "TotalRetailQoQPct": 1.1,
+    "EcommerceQoQPct": 1.6,
+    "TotalRetailYoYPct": 5.6,
+    "EcommerceYoYPct": 10.4
+  },
+  "checksum_validation": "Passed",
+  "sales_share_validation": "Passed",
+  "latest_release_reconciliation": "Passed",
+  "limitations": [
+    "Nominal monetary estimates, not inflation-adjusted.",
+    "Preliminary estimates may be revised.",
+    "Adjusted and unadjusted series must remain distinct.",
+    "Sampling variability affects estimate precision.",
+    "Missing historical growth values are not zero."
+  ]
+}

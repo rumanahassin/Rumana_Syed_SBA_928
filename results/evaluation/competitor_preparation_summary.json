@@ -1,0 +1,41 @@
+{
+  "total_records": 36,
+  "companies": [
+    "Amazon",
+    "Target",
+    "Walmart"
+  ],
+  "records_by_company": {
+    "Target": 18,
+    "Walmart": 12,
+    "Amazon": 6
+  },
+  "records_by_value_type": {
+    "Reported": 21,
+    "Reported approximate": 12,
+    "Calculated approximate": 3
+  },
+  "source_documents": [
+    "Amazon FY2025 Annual Report",
+    "Target FY2025 Annual Report",
+    "Walmart FY2026 Annual Report"
+  ],
+  "validation": {
+    "record_count": "Passed",
+    "required_fields": "Passed",
+    "unique_metric_records": "Passed",
+    "period_dates": "Passed",
+    "monetary_values": "Passed",
+    "percentage_ranges": "Passed",
+    "walmart_segment_reconciliation": "Passed",
+    "target_digital_share_reconciliation": "Passed"
+  },
+  "limitations": [
+    "Company metrics have different definitions.",
+    "Fiscal year labels do not imply identical periods.",
+    "Rounded disclosures have limited precision.",
+    "Seller services revenue is not marketplace GMV.",
+    "Store fulfillment share is not digital-only fulfillment.",
+    "These metrics do not establish e-commerce market share."
+  ]
+}

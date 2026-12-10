@@ -1,0 +1,6 @@
+Year,Quarter,Period,EstimateStatus,Adjustment,SourceFile,TotalRetailCVPct,EcommerceCVPct,EcommerceShareSE,TotalRetailQoQSE,EcommerceQoQSE,TotalRetailYoYSE,EcommerceYoYSE
+2025,3,2025-Q3,Not marked preliminary,See source methodology,26q3table2.xlsx,0.9,1.7,0.2,0.1,0.2,0.2,0.5
+2025,4,2025-Q4,Not marked preliminary,See source methodology,26q3table2.xlsx,0.9,1.8,0.2,0.1,0.3,0.2,0.7
+2026,1,2026-Q1,Not marked preliminary,See source methodology,26q3table2.xlsx,1.0,1.8,0.2,0.1,0.2,0.3,0.5
+2026,2,2026-Q2,Not marked preliminary,See source methodology,26q3table2.xlsx,1.0,1.7,0.2,0.1,0.2,0.3,0.5
+2026,3,2026-Q3,p,See source methodology,26q3table2.xlsx,1.0,1.8,0.2,0.1,0.2,0.3,0.5
