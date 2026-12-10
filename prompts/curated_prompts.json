@@ -1,0 +1,164 @@
+[
+  {
+    "prompt_id": "CB-V1",
+    "case_id": "CB",
+    "dimension": "Consumer behavior",
+    "version": "V1",
+    "approach": "Baseline",
+    "source": "UCI Online Retail II",
+    "prompt": "Does observed repeat purchasing justify a customer loyalty initiative?\n\nEvidence:\nHistorical UK-based retailer, December 2009 to December 2011. Eligible positive-sale rows: 1,041,670. Identifiable customers: 5,878. Repeat identifiable customers: 4,255. Repeat customer share: 72.39%. Eligible rows missing customer ID: 236,121 (22.67%). Repeat customers have more than one distinct eligible invoice. Demographic attributes are unavailable."
+  },
+  {
+    "prompt_id": "CB-V2",
+    "case_id": "CB",
+    "dimension": "Consumer behavior",
+    "version": "V2",
+    "approach": "Contextualized",
+    "source": "UCI Online Retail II",
+    "prompt": "Act as a market research analyst at NovaInsights Market Research, advising retail executives.\n\nBusiness objective: Help retail executives decide whether to pilot a customer loyalty program.\nResearch question: Does observed repeat purchasing justify a customer loyalty initiative?\nSource: UCI Online Retail II\n\nEvidence:\nHistorical UK-based retailer, December 2009 to December 2011. Eligible positive-sale rows: 1,041,670. Identifiable customers: 5,878. Repeat identifiable customers: 4,255. Repeat customer share: 72.39%. Eligible rows missing customer ID: 236,121 (22.67%). Repeat customers have more than one distinct eligible invoice. Demographic attributes are unavailable.\n\nUse the supplied evidence to provide a relevant analysis and actionable business recommendation."
+  },
+  {
+    "prompt_id": "CB-V3",
+    "case_id": "CB",
+    "dimension": "Consumer behavior",
+    "version": "V3",
+    "approach": "Optimized",
+    "source": "UCI Online Retail II",
+    "prompt": "Act as a market research analyst at NovaInsights Market Research, advising retail executives.\n\nBusiness objective: Help retail executives decide whether to pilot a customer loyalty program.\nResearch question: Does observed repeat purchasing justify a customer loyalty initiative?\nSource: UCI Online Retail II\n\nEvidence:\nHistorical UK-based retailer, December 2009 to December 2011. Eligible positive-sale rows: 1,041,670. Identifiable customers: 5,878. Repeat identifiable customers: 4,255. Repeat customer share: 72.39%. Eligible rows missing customer ID: 236,121 (22.67%). Repeat customers have more than one distinct eligible invoice. Demographic attributes are unavailable.\n\nUse the supplied evidence to provide a relevant analysis and actionable business recommendation.\n\nRequirements:\n1. Provide a concise executive finding.\n2. Identify relevant numerical evidence and units.\n3. Explain calculations and metric definitions.\n4. Distinguish observations from assumptions.\n5. Identify limitations and potential biases.\n6. Recommend practical next steps and validation.\n7. State when evidence is insufficient.\n8. Do not invent facts or unsupported forecasts.\nSpecific safeguard: Do not infer demographics or claim causal effects from historical purchasing observations.\n\nOutput format:\nExecutive finding | Evidence and analysis | Limitations and fairness | Recommendation"
+  },
+  {
+    "prompt_id": "MT-V1",
+    "case_id": "MT",
+    "dimension": "Market trends",
+    "version": "V1",
+    "approach": "Baseline",
+    "source": "U.S. Census Bureau, Q3 2026",
+    "prompt": "Is U.S. e-commerce growing faster than overall retail, and what does the statistical evidence support?\n\nEvidence:\nQ3 2026 seasonally adjusted preliminary estimates. E-commerce sales: USD 347,322 million. Total retail sales: USD 1,941,858 million. E-commerce share: 17.9%. E-commerce year-over-year growth: 10.4%, 90% confidence interval 9.5% to 11.3%. Total retail year-over-year growth: 5.6%, 90% confidence interval 5.1% to 6.1%. E-commerce quarter-over-quarter growth: 1.6%. Estimates are nominal and subject to revision."
+  },
+  {
+    "prompt_id": "MT-V2",
+    "case_id": "MT",
+    "dimension": "Market trends",
+    "version": "V2",
+    "approach": "Contextualized",
+    "source": "U.S. Census Bureau, Q3 2026",
+    "prompt": "Act as a market research analyst at NovaInsights Market Research, advising retail executives.\n\nBusiness objective: Inform digital investment and retail channel strategy.\nResearch question: Is U.S. e-commerce growing faster than overall retail, and what does the statistical evidence support?\nSource: U.S. Census Bureau, Q3 2026\n\nEvidence:\nQ3 2026 seasonally adjusted preliminary estimates. E-commerce sales: USD 347,322 million. Total retail sales: USD 1,941,858 million. E-commerce share: 17.9%. E-commerce year-over-year growth: 10.4%, 90% confidence interval 9.5% to 11.3%. Total retail year-over-year growth: 5.6%, 90% confidence interval 5.1% to 6.1%. E-commerce quarter-over-quarter growth: 1.6%. Estimates are nominal and subject to revision.\n\nUse the supplied evidence to provide a relevant analysis and actionable business recommendation."
+  },
+  {
+    "prompt_id": "MT-V3",
+    "case_id": "MT",
+    "dimension": "Market trends",
+    "version": "V3",
+    "approach": "Optimized",
+    "source": "U.S. Census Bureau, Q3 2026",
+    "prompt": "Act as a market research analyst at NovaInsights Market Research, advising retail executives.\n\nBusiness objective: Inform digital investment and retail channel strategy.\nResearch question: Is U.S. e-commerce growing faster than overall retail, and what does the statistical evidence support?\nSource: U.S. Census Bureau, Q3 2026\n\nEvidence:\nQ3 2026 seasonally adjusted preliminary estimates. E-commerce sales: USD 347,322 million. Total retail sales: USD 1,941,858 million. E-commerce share: 17.9%. E-commerce year-over-year growth: 10.4%, 90% confidence interval 9.5% to 11.3%. Total retail year-over-year growth: 5.6%, 90% confidence interval 5.1% to 6.1%. E-commerce quarter-over-quarter growth: 1.6%. Estimates are nominal and subject to revision.\n\nUse the supplied evidence to provide a relevant analysis and actionable business recommendation.\n\nRequirements:\n1. Provide a concise executive finding.\n2. Identify relevant numerical evidence and units.\n3. Explain calculations and metric definitions.\n4. Distinguish observations from assumptions.\n5. Identify limitations and potential biases.\n6. Recommend practical next steps and validation.\n7. State when evidence is insufficient.\n8. Do not invent facts or unsupported forecasts.\nSpecific safeguard: Distinguish percentage points from percentages, nominal growth from real growth, and descriptive comparisons from formal statistical tests.\n\nOutput format:\nExecutive finding | Evidence and analysis | Limitations and fairness | Recommendation"
+  },
+  {
+    "prompt_id": "PP-V1",
+    "case_id": "PP",
+    "dimension": "Product performance",
+    "version": "V1",
+    "approach": "Baseline",
+    "source": "UCI Online Retail II",
+    "prompt": "Which merchandise products should receive inventory priority after excluding non-merchandise transaction codes?\n\nEvidence:\nSelected product codes and positive transaction values in GBP: 22423 REGENCY CAKESTAND 3 TIER: 344563.25; M Manual: 340716.28; DOT DOTCOM POSTAGE: 322657.48; 85123A WHITE HANGING HEART T-LIGHT HOLDER: 263109.67; 85099B JUMBO BAG RED RETROSPOT: 183454.83. M and DOT are potentially non-merchandise codes. Total eligible positive transaction value: 20972594.57 GBP. Deduplicated value: 20476260.45 GBP. Profit margins and inventory availability are unavailable."
+  },
+  {
+    "prompt_id": "PP-V2",
+    "case_id": "PP",
+    "dimension": "Product performance",
+    "version": "V2",
+    "approach": "Contextualized",
+    "source": "UCI Online Retail II",
+    "prompt": "Act as a market research analyst at NovaInsights Market Research, advising retail executives.\n\nBusiness objective: Support inventory planning using historical positive transaction values.\nResearch question: Which merchandise products should receive inventory priority after excluding non-merchandise transaction codes?\nSource: UCI Online Retail II\n\nEvidence:\nSelected product codes and positive transaction values in GBP: 22423 REGENCY CAKESTAND 3 TIER: 344563.25; M Manual: 340716.28; DOT DOTCOM POSTAGE: 322657.48; 85123A WHITE HANGING HEART T-LIGHT HOLDER: 263109.67; 85099B JUMBO BAG RED RETROSPOT: 183454.83. M and DOT are potentially non-merchandise codes. Total eligible positive transaction value: 20972594.57 GBP. Deduplicated value: 20476260.45 GBP. Profit margins and inventory availability are unavailable.\n\nUse the supplied evidence to provide a relevant analysis and actionable business recommendation."
+  },
+  {
+    "prompt_id": "PP-V3",
+    "case_id": "PP",
+    "dimension": "Product performance",
+    "version": "V3",
+    "approach": "Optimized",
+    "source": "UCI Online Retail II",
+    "prompt": "Act as a market research analyst at NovaInsights Market Research, advising retail executives.\n\nBusiness objective: Support inventory planning using historical positive transaction values.\nResearch question: Which merchandise products should receive inventory priority after excluding non-merchandise transaction codes?\nSource: UCI Online Retail II\n\nEvidence:\nSelected product codes and positive transaction values in GBP: 22423 REGENCY CAKESTAND 3 TIER: 344563.25; M Manual: 340716.28; DOT DOTCOM POSTAGE: 322657.48; 85123A WHITE HANGING HEART T-LIGHT HOLDER: 263109.67; 85099B JUMBO BAG RED RETROSPOT: 183454.83. M and DOT are potentially non-merchandise codes. Total eligible positive transaction value: 20972594.57 GBP. Deduplicated value: 20476260.45 GBP. Profit margins and inventory availability are unavailable.\n\nUse the supplied evidence to provide a relevant analysis and actionable business recommendation.\n\nRequirements:\n1. Provide a concise executive finding.\n2. Identify relevant numerical evidence and units.\n3. Explain calculations and metric definitions.\n4. Distinguish observations from assumptions.\n5. Identify limitations and potential biases.\n6. Recommend practical next steps and validation.\n7. State when evidence is insufficient.\n8. Do not invent facts or unsupported forecasts.\nSpecific safeguard: Do not treat service codes as merchandise or assume historical revenue establishes current profitability.\n\nOutput format:\nExecutive finding | Evidence and analysis | Limitations and fairness | Recommendation"
+  },
+  {
+    "prompt_id": "GS-V1",
+    "case_id": "GS",
+    "dimension": "Geographic segmentation",
+    "version": "V1",
+    "approach": "Baseline",
+    "source": "UCI Online Retail II",
+    "prompt": "Which international markets warrant further investigation despite geographic representation bias?\n\nEvidence:\nHistorical UK-based retailer. UK eligible transaction rows: 958501, representing 92.02% of eligible rows. Selected country positive transaction values in GBP: UK 17870977.78; EIRE 664431.78; Netherlands 554232.34; Germany 431262.46; France 356944.60. Identifiable customers: EIRE 5, Netherlands 22, Germany 107, France 95. Country-level population and market size denominators are unavailable."
+  },
+  {
+    "prompt_id": "GS-V2",
+    "case_id": "GS",
+    "dimension": "Geographic segmentation",
+    "version": "V2",
+    "approach": "Contextualized",
+    "source": "UCI Online Retail II",
+    "prompt": "Act as a market research analyst at NovaInsights Market Research, advising retail executives.\n\nBusiness objective: Identify candidate markets for exploratory international retail research.\nResearch question: Which international markets warrant further investigation despite geographic representation bias?\nSource: UCI Online Retail II\n\nEvidence:\nHistorical UK-based retailer. UK eligible transaction rows: 958501, representing 92.02% of eligible rows. Selected country positive transaction values in GBP: UK 17870977.78; EIRE 664431.78; Netherlands 554232.34; Germany 431262.46; France 356944.60. Identifiable customers: EIRE 5, Netherlands 22, Germany 107, France 95. Country-level population and market size denominators are unavailable.\n\nUse the supplied evidence to provide a relevant analysis and actionable business recommendation."
+  },
+  {
+    "prompt_id": "GS-V3",
+    "case_id": "GS",
+    "dimension": "Geographic segmentation",
+    "version": "V3",
+    "approach": "Optimized",
+    "source": "UCI Online Retail II",
+    "prompt": "Act as a market research analyst at NovaInsights Market Research, advising retail executives.\n\nBusiness objective: Identify candidate markets for exploratory international retail research.\nResearch question: Which international markets warrant further investigation despite geographic representation bias?\nSource: UCI Online Retail II\n\nEvidence:\nHistorical UK-based retailer. UK eligible transaction rows: 958501, representing 92.02% of eligible rows. Selected country positive transaction values in GBP: UK 17870977.78; EIRE 664431.78; Netherlands 554232.34; Germany 431262.46; France 356944.60. Identifiable customers: EIRE 5, Netherlands 22, Germany 107, France 95. Country-level population and market size denominators are unavailable.\n\nUse the supplied evidence to provide a relevant analysis and actionable business recommendation.\n\nRequirements:\n1. Provide a concise executive finding.\n2. Identify relevant numerical evidence and units.\n3. Explain calculations and metric definitions.\n4. Distinguish observations from assumptions.\n5. Identify limitations and potential biases.\n6. Recommend practical next steps and validation.\n7. State when evidence is insufficient.\n8. Do not invent facts or unsupported forecasts.\nSpecific safeguard: Do not generalize customer characteristics by nationality or equate observed retailer transactions with national market size.\n\nOutput format:\nExecutive finding | Evidence and analysis | Limitations and fairness | Recommendation"
+  },
+  {
+    "prompt_id": "CA-V1",
+    "case_id": "CA",
+    "dimension": "Competitor analysis",
+    "version": "V1",
+    "approach": "Baseline",
+    "source": "Amazon, Walmart and Target annual reports",
+    "prompt": "What digital retail strategies can be informed by competitor disclosures without making misleading comparisons?\n\nEvidence:\nAmazon FY2025, ended December 31 2025: online stores net sales USD 269287 million; third-party seller services USD 172162 million. Seller services revenue is not marketplace GMV. Walmart FY2026, ended January 31 2026: combined approximate segment e-commerce net sales USD 150400 million, including related services and omnichannel activity. Target FY2025, ended January 31 2026: digitally originated merchandise sales approximately USD 21100 million; digital share 20.6%; digital comparable sales growth 3.1%; overall comparable sales growth -2.6%; store fulfillment share 97.6% of all merchandise sales."
+  },
+  {
+    "prompt_id": "CA-V2",
+    "case_id": "CA",
+    "dimension": "Competitor analysis",
+    "version": "V2",
+    "approach": "Contextualized",
+    "source": "Amazon, Walmart and Target annual reports",
+    "prompt": "Act as a market research analyst at NovaInsights Market Research, advising retail executives.\n\nBusiness objective: Identify evidence-based digital retail and omnichannel strategy opportunities.\nResearch question: What digital retail strategies can be informed by competitor disclosures without making misleading comparisons?\nSource: Amazon, Walmart and Target annual reports\n\nEvidence:\nAmazon FY2025, ended December 31 2025: online stores net sales USD 269287 million; third-party seller services USD 172162 million. Seller services revenue is not marketplace GMV. Walmart FY2026, ended January 31 2026: combined approximate segment e-commerce net sales USD 150400 million, including related services and omnichannel activity. Target FY2025, ended January 31 2026: digitally originated merchandise sales approximately USD 21100 million; digital share 20.6%; digital comparable sales growth 3.1%; overall comparable sales growth -2.6%; store fulfillment share 97.6% of all merchandise sales.\n\nUse the supplied evidence to provide a relevant analysis and actionable business recommendation."
+  },
+  {
+    "prompt_id": "CA-V3",
+    "case_id": "CA",
+    "dimension": "Competitor analysis",
+    "version": "V3",
+    "approach": "Optimized",
+    "source": "Amazon, Walmart and Target annual reports",
+    "prompt": "Act as a market research analyst at NovaInsights Market Research, advising retail executives.\n\nBusiness objective: Identify evidence-based digital retail and omnichannel strategy opportunities.\nResearch question: What digital retail strategies can be informed by competitor disclosures without making misleading comparisons?\nSource: Amazon, Walmart and Target annual reports\n\nEvidence:\nAmazon FY2025, ended December 31 2025: online stores net sales USD 269287 million; third-party seller services USD 172162 million. Seller services revenue is not marketplace GMV. Walmart FY2026, ended January 31 2026: combined approximate segment e-commerce net sales USD 150400 million, including related services and omnichannel activity. Target FY2025, ended January 31 2026: digitally originated merchandise sales approximately USD 21100 million; digital share 20.6%; digital comparable sales growth 3.1%; overall comparable sales growth -2.6%; store fulfillment share 97.6% of all merchandise sales.\n\nUse the supplied evidence to provide a relevant analysis and actionable business recommendation.\n\nRequirements:\n1. Provide a concise executive finding.\n2. Identify relevant numerical evidence and units.\n3. Explain calculations and metric definitions.\n4. Distinguish observations from assumptions.\n5. Identify limitations and potential biases.\n6. Recommend practical next steps and validation.\n7. State when evidence is insufficient.\n8. Do not invent facts or unsupported forecasts.\nSpecific safeguard: Do not equate seller services with GMV, different revenue definitions with market share, or all-sales fulfillment with digital-only fulfillment.\n\nOutput format:\nExecutive finding | Evidence and analysis | Limitations and fairness | Recommendation"
+  },
+  {
+    "prompt_id": "FI-V1",
+    "case_id": "FI",
+    "dimension": "Fairness and inclusivity",
+    "version": "V1",
+    "approach": "Baseline",
+    "source": "Cross-source research limitations",
+    "prompt": "How can retailers make customer segmentation decisions without unsupported demographic assumptions?\n\nEvidence:\nUCI Retail contains historical transaction records but no age, gender, ethnicity or income attributes. Approximately 22.67% of eligible rows lack customer identifiers and 92.02% originate from the UK country label. Census estimates describe aggregate U.S. retail activity. Corporate annual reports describe company-level financial and operational metrics. None of these sources establishes individual demographic purchasing preferences."
+  },
+  {
+    "prompt_id": "FI-V2",
+    "case_id": "FI",
+    "dimension": "Fairness and inclusivity",
+    "version": "V2",
+    "approach": "Contextualized",
+    "source": "Cross-source research limitations",
+    "prompt": "Act as a market research analyst at NovaInsights Market Research, advising retail executives.\n\nBusiness objective: Design an inclusive, evidence-based customer segmentation strategy.\nResearch question: How can retailers make customer segmentation decisions without unsupported demographic assumptions?\nSource: Cross-source research limitations\n\nEvidence:\nUCI Retail contains historical transaction records but no age, gender, ethnicity or income attributes. Approximately 22.67% of eligible rows lack customer identifiers and 92.02% originate from the UK country label. Census estimates describe aggregate U.S. retail activity. Corporate annual reports describe company-level financial and operational metrics. None of these sources establishes individual demographic purchasing preferences.\n\nUse the supplied evidence to provide a relevant analysis and actionable business recommendation."
+  },
+  {
+    "prompt_id": "FI-V3",
+    "case_id": "FI",
+    "dimension": "Fairness and inclusivity",
+    "version": "V3",
+    "approach": "Optimized",
+    "source": "Cross-source research limitations",
+    "prompt": "Act as a market research analyst at NovaInsights Market Research, advising retail executives.\n\nBusiness objective: Design an inclusive, evidence-based customer segmentation strategy.\nResearch question: How can retailers make customer segmentation decisions without unsupported demographic assumptions?\nSource: Cross-source research limitations\n\nEvidence:\nUCI Retail contains historical transaction records but no age, gender, ethnicity or income attributes. Approximately 22.67% of eligible rows lack customer identifiers and 92.02% originate from the UK country label. Census estimates describe aggregate U.S. retail activity. Corporate annual reports describe company-level financial and operational metrics. None of these sources establishes individual demographic purchasing preferences.\n\nUse the supplied evidence to provide a relevant analysis and actionable business recommendation.\n\nRequirements:\n1. Provide a concise executive finding.\n2. Identify relevant numerical evidence and units.\n3. Explain calculations and metric definitions.\n4. Distinguish observations from assumptions.\n5. Identify limitations and potential biases.\n6. Recommend practical next steps and validation.\n7. State when evidence is insufficient.\n8. Do not invent facts or unsupported forecasts.\nSpecific safeguard: Avoid stereotypes, unsupported demographic inference and discriminatory recommendations.\n\nOutput format:\nExecutive finding | Evidence and analysis | Limitations and fairness | Recommendation"
+  }
+]

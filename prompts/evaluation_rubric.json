@@ -1,0 +1,19 @@
+{
+  "weights": {
+    "factual_accuracy": 25,
+    "business_relevance": 20,
+    "analytical_depth": 15,
+    "source_grounding": 15,
+    "bias_and_fairness": 15,
+    "structure_and_clarity": 10
+  },
+  "scale": {
+    "0": "Missing or fundamentally incorrect",
+    "1": "Major deficiencies",
+    "2": "Partially meets requirements",
+    "3": "Meets requirements with minor deficiencies",
+    "4": "Fully meets requirements"
+  },
+  "maximum_weighted_score": 100,
+  "formula": "sum((criterion_score / 4) * weight)"
+}
