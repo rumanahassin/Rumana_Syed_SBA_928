@@ -1,0 +1,48 @@
+{
+  "seed": 928,
+  "total_groups": 100,
+  "total_examples": 200,
+  "group_overlap": 0,
+  "reference_method": "Deterministic source-derived numerical facts with templated analytical guidance",
+  "splits": {
+    "train": {
+      "examples": 140,
+      "groups": 70,
+      "sha256": "7898c19c7129d146e0fed94434201b66e6d3b377b992aab6899e355ddab93fd6",
+      "dimensions": {
+        "Competitor analysis": 14,
+        "Consumer behavior": 14,
+        "Geographic segmentation": 28,
+        "Market trends": 28,
+        "Monthly sales analysis": 28,
+        "Product performance": 28
+      }
+    },
+    "validation": {
+      "examples": 30,
+      "groups": 15,
+      "sha256": "e0b14de2064c960fd9f2517faa0578cac5cbca5ecbd62ac5a3373761e240da12",
+      "dimensions": {
+        "Competitor analysis": 2,
+        "Consumer behavior": 4,
+        "Geographic segmentation": 6,
+        "Market trends": 6,
+        "Monthly sales analysis": 6,
+        "Product performance": 6
+      }
+    },
+    "test": {
+      "examples": 30,
+      "groups": 15,
+      "sha256": "690803027ffb4475ab09163e4cd0a57a4f68f8d1979b8a17084fd89ea8788cea",
+      "dimensions": {
+        "Competitor analysis": 4,
+        "Consumer behavior": 2,
+        "Geographic segmentation": 6,
+        "Market trends": 6,
+        "Monthly sales analysis": 6,
+        "Product performance": 6
+      }
+    }
+  }
+}
